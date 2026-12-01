@@ -1,0 +1,239 @@
+.app {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px 16px 40px;
+}
+
+/* ---------- Header ---------- */
+.header {
+  text-align: center;
+  background: linear-gradient(135deg, #0b3d91, #1565c0);
+  color: #fff;
+  padding: 32px 20px;
+  border-radius: 16px;
+  margin-bottom: 28px;
+  box-shadow: 0 6px 18px rgba(11, 61, 145, 0.25);
+}
+
+.header h1 {
+  margin: 0 0 8px;
+  font-size: 1.9rem;
+}
+
+.subtitulo {
+  margin: 0 0 18px;
+  opacity: 0.85;
+  font-size: 0.95rem;
+}
+
+.contador {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.18);
+  padding: 8px 18px;
+  border-radius: 999px;
+  font-size: 1rem;
+}
+
+/* ---------- Cards ---------- */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  gap: 20px;
+  margin-bottom: 36px;
+}
+
+.card {
+  background: #fff;
+  border: 2px solid #e3e8ef;
+  border-radius: 14px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: border-color 0.2s, background-color 0.2s, transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+}
+
+.card.revisado {
+  background: #e8f5e9;
+  border-color: #43a047;
+}
+
+.card h2 {
+  margin: 0;
+  font-size: 1.25rem;
+  color: #0b3d91;
+}
+
+.card.revisado h2 {
+  color: #2e7d32;
+}
+
+.explicacao {
+  margin: 0;
+  line-height: 1.55;
+  color: #333;
+}
+
+.exemplo {
+  background: #1e1e2e;
+  color: #e6e6f0;
+  padding: 12px 14px;
+  border-radius: 10px;
+}
+
+.exemplo strong {
+  display: block;
+  margin-bottom: 6px;
+  color: #90caf9;
+  font-size: 0.85rem;
+}
+
+.exemplo pre {
+  margin: 0;
+  font-family: Consolas, 'Courier New', monospace;
+  font-size: 0.85rem;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.erro-comum {
+  background: #fff4e5;
+  border-left: 4px solid #ef6c00;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+
+.erro-comum strong {
+  color: #bf360c;
+}
+
+.erro-comum p {
+  margin: 4px 0 10px;
+  line-height: 1.45;
+}
+
+.erro-comum p:last-child {
+  margin-bottom: 0;
+}
+
+.btn-revisar {
+  margin-top: auto;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #1565c0;
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-revisar:hover {
+  background: #0b3d91;
+}
+
+.card.revisado .btn-revisar {
+  background: #43a047;
+}
+
+.card.revisado .btn-revisar:hover {
+  background: #2e7d32;
+}
+
+/* ---------- Lista de dúvidas ---------- */
+.duvidas {
+  background: #fff;
+  border: 2px solid #e3e8ef;
+  border-radius: 14px;
+  padding: 22px;
+}
+
+.duvidas h2 {
+  margin: 0 0 16px;
+  color: #0b3d91;
+}
+
+.form-duvida {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.form-duvida input {
+  flex: 1;
+  padding: 10px 12px;
+  border: 2px solid #cfd8e3;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.form-duvida input:focus {
+  outline: none;
+  border-color: #1565c0;
+}
+
+.form-duvida button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #1565c0;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.form-duvida button:hover {
+  background: #0b3d91;
+}
+
+.duvidas ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.duvidas li {
+  background: #f1f6fd;
+  border-left: 4px solid #1565c0;
+  padding: 10px 14px;
+  border-radius: 8px;
+}
+
+.vazio {
+  margin: 0;
+  color: #777;
+  font-style: italic;
+}
+
+/* ---------- Footer ---------- */
+.footer {
+  margin-top: 36px;
+  text-align: center;
+  color: #777;
+  font-size: 0.85rem;
+}
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 480px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .form-duvida {
+    flex-direction: column;
+  }
+
+  .header h1 {
+    font-size: 1.5rem;
+  }
+}
